@@ -55,14 +55,14 @@ html:lang(ko){word-break:keep-all}html:lang(th) h1{line-height:1.38;letter-spaci
 @media(max-width:1080px){html:is(:lang(ko),:lang(ja),:lang(th)) .strip{display:grid;grid-template-columns:repeat(3,1fr)}html:is(:lang(ko),:lang(ja),:lang(th)) .strip button+button:before{display:none}}
 @media(max-width:700px){html:is(:lang(ko),:lang(ja),:lang(th)) h1{font-size:min(11vw,64px)}.lang{padding-left:8px}nav{gap:10px}.strip{padding-inline:3px}.strip button{gap:5px}.choices button{font-size:.81rem}header{padding-inline:4%}header img{width:132px}}
 @media(max-width:420px){nav a:nth-child(2){display:none}.lang{border:none}.strip button{font-size:.79rem}.copy .pill{padding-inline:14px;font-size:.94rem}}
-html:lang(ja) h1{font-size:min(4.35vw,86px)}@media(max-width:700px){html:lang(ja) h1{font-size:9.6vw}}.store-copy{max-width:870px;margin-top:18px;font-size:1.06rem}article{scroll-margin-top:24px}</style></head><body>
+html:lang(ja) h1{font-size:min(4.35vw,86px)}@media(max-width:700px){html:lang(ja) h1{font-size:9.6vw}}.store-copy{max-width:870px;margin-top:18px;font-size:1.06rem}article{scroll-margin-top:24px}#ns-consent:not([hidden]){display:flex;align-items:center;gap:14px;flex-wrap:wrap;position:fixed;bottom:12px;left:50%;transform:translateX(-50%);width:min(94%,890px);background:#fffef8;color:#073d2b;border:1px solid #bdd4be;box-shadow:0 2px 24px #022a2026;padding:15px 20px;border-radius:16px;font-size:1rem;line-height:1.4;z-index:1200;max-height:50vh;overflow:auto}#ns-consent>div:first-child{flex:1 1 320px}.ns-options{display:flex;gap:10px}.ns-options button{float:none;background:#074831;color:#fff;font-size:1rem;padding:11px 17px;border-radius:32px}.ns-options button:hover{background:#117842}.ns-manage,#ns-privacy a{text-decoration:underline;text-underline-offset:3px}#ns-privacy{width:min(92vw,590px);max-height:86vh;padding:25px}#ns-privacy p{max-width:none;font-size:1rem;margin:14px 0}#ns-privacy h3{font-size:1.35rem}#ns-privacy .ns-options{margin-top:22px}html:has(#ns-consent:not([hidden])){scroll-padding-bottom:175px}body:has(#ns-consent:not([hidden])){padding-bottom:180px}</style></head><body>
 <header><a href="#" aria-label="New Star"><img src=logo.png alt="New Star"></a><nav><a href="#aisles">商品分类</a><a href="#stores">门店</a><a href="#contact">联系我们</a><label class=lang><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><select id="language" aria-label="选择语言" onchange="switchLanguage(this.value)">
 <option value="en" lang="en">English</option><option selected value="zh" lang="zh">中文</option><option value="ko" lang="ko">한국어</option><option value="ja" lang="ja">日本語</option><option value="th" lang="th">ไทย</option></select></label></nav></header>
 <main><div class=copy><div class=label><span class=pin><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10Q20 15 12 22Q4 15 4 10A8 8 0 1 1 20 10M15 10a3 3 0 1 1-6 0a3 3 0 1 1 6 0"/></svg></span><span id=place>新西兰 · 皇后镇</span></div><h1>皇后镇的<br><em>新星亚洲超市</em></h1><p>从新鲜蔬菜、米面调味到亚洲零食，在镇中心和 Frankton 两家店都能找到熟悉的家乡味。</p><a class=pill href="#stores"><span class=pin><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10Q20 15 12 22Q4 15 4 10A8 8 0 1 1 20 10M15 10a3 3 0 1 1-6 0a3 3 0 1 1 6 0"/></svg></span><span>查找附近门店</span></a></div><div class=photo role=img aria-label="青江菜、蘑菇、面条和橘子"></div>
 <svg class=seal viewBox="0 0 120 120" aria-hidden=true><circle cx="60" cy="60" r="59" fill="#ffdb5b"/><defs><path id=ring d="M60 60m-43 0a43 43 0 1 1 86 0a43 43 0 1 1 -86 0"/></defs><text font-family="Arial" font-size="12" font-weight="bold" letter-spacing="1.6"><textPath href="#ring" textLength="268">NEW STAR ✦ QUEENSTOWN ✦ NZ ✦ </textPath></text><g fill=none stroke="#073d2b" stroke-width="3"><path d="M27 72L48 47 56 56 69 38 94 72ZM41 56l8 3 3-6M59 52l9 3 7-8M39 79h43M49 85h21"/><circle cx="49" cy="36" r="5"/></g></svg></main>
 <div id=aisles class=strip><button onclick="showCat(0)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 21Q2 19 6 13L13 5Q16 2 19 5Q22 8 18 12L9 20Q6 22 4 21ZM16 4Q15 0 12 2L13 5M19 5L22 2M20 8Q25 9 21 12L18 12M10 9l3 3M6 14l2 2M11 18l-2-2"/></svg>新鲜蔬果</button><button onclick="showCat(1)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12H22Q20 20 12 20T2 12ZM8 22H16M7 12V6Q7 4 9 4H21M10 12V7H22M13 12V7M16 12V7"/></svg>米面主食</button><button onclick="showCat(2)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 2H16V5H8ZM9 5V8Q5 10 5 13V21H19V13Q19 10 15 8V5M5 12H19M5 18H19M12 14v2"/></svg>调味干货</button><button onclick="showCat(3)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 1V23M3 7L21 17M3 17L21 7M9 3L12 6 15 3M9 21L12 18 15 21M3 11L7 9 6 5M18 19L17 15 21 13M6 19L7 15 3 13M21 11L17 9 18 5"/></svg>冷冻食品</button><button onclick="showCat(4)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 2H20L18 7V17L20 22H4L6 17V7ZM5 5H19M5 19H19M15 12a3 3 0 1 1-6 0a3 3 0 1 1 6 0"/></svg>休闲零食</button><button onclick="showCat(5)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 7H19L17 22H7ZM4 7H20V5H4ZM12 5L14 1H19M10 16h.3M14 18h.3M14 13h.3M10 19h.3"/></svg>饮料茶饮</button></div><section id=stores><h2>我们的门店</h2><p class="store-copy">在皇后镇市中心买菜，可以去 Shotover Street 的 Asian Mart。如果想在皇后镇机场附近找华人超市，可以去 Frankton 的 The Landing，店名是 New Star Asian Market。想在民宿煮火锅，可以提前打电话问问有没有喜欢的锅底、菌菇、鱼丸和粉丝。</p><div class=grid><article id="queenstown"><div class=row><h3>Queenstown</h3><span class=status></span></div><div class=name>Asian Mart</div><div class=line><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10Q20 15 12 22Q4 15 4 10A8 8 0 1 1 20 10M15 10a3 3 0 1 1-6 0a3 3 0 1 1 6 0"/></svg>6/19 Shotover Street, Queenstown</div><div class="line hours"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0M12 6V12L16 14"/></svg>3–10 月 09:00–21:00<br>11–2 月 09:00–22:00</div><div class=line><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3H8L10 8L7 11Q9 15 13 17L16 14L21 16V21Q5 22 3 3Z"/></svg><a href="tel:+6434418500">03 441 8500</a></div><a class=pill target=_blank rel=noopener href="https://www.google.com/maps/dir/?api=1&destination=6%2F19%20Shotover%20Street%2C%20Queenstown%2C%20New%20Zealand">打开地图导航</a></article><article id="frankton"><div class=row><h3>Frankton</h3><span class=status></span></div><div class=name>New Star Asian Market</div><div class=line><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10Q20 15 12 22Q4 15 4 10A8 8 0 1 1 20 10M15 10a3 3 0 1 1-6 0a3 3 0 1 1 6 0"/></svg>4/5 Hawthorne Drive, Frankton, Queenstown</div><div class="line hours"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0M12 6V12L16 14"/></svg>每天 09:00–19:00</div><div class=line><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3H8L10 8L7 11Q9 15 13 17L16 14L21 16V21Q5 22 3 3Z"/></svg><a href="tel:+6434413016">03 441 3016</a></div><a class=pill target=_blank rel=noopener href="https://www.google.com/maps/dir/?api=1&destination=4%2F5%20Hawthorne%20Drive%2C%20Frankton%2C%20Queenstown%2C%20New%20Zealand">打开地图导航</a></article></div>
 <div class=mapbar><h3 id=maptitle>门店地图</h3><div class=choices hidden style="display:none"><button onclick="selectShop(-1)">两家门店</button><button onclick="selectShop(0)">Queenstown</button><button onclick="selectShop(1)">Frankton</button></div></div>
-<div id=map role=region aria-labelledby=maptitle><div style="padding:30px">若地图无法显示，请使用上方的导航链接。</div></div></section><footer id=contact><strong>New Star Asian Market</strong><a href="mailto:admin@newstar.co.nz">admin@newstar.co.nz</a><a href="#">返回顶部</a></footer>
+<div id=map role=region aria-labelledby=maptitle><div style="padding:30px">若地图无法显示，请使用上方的导航链接。</div></div></section><footer id=contact><strong>New Star Asian Market</strong><a href="mailto:admin@newstar.co.nz">admin@newstar.co.nz</a><a href="#">返回顶部</a><button class="ns-manage" data-choice="show">隐私与 Cookie</button></footer>
 <dialog><button aria-label="关闭" onclick="this.parentNode.close()">×</button><h3></h3><p></p><a class=pill href="#stores" onclick="this.parentNode.close()">联系门店</a></dialog>
 <script>
 
@@ -117,7 +117,7 @@ const points=[[-45.0305619,168.6604596],[-45.0247253,168.7426977]]
 let storeMap,markers=[],selectedShop=-1
 function mapPopup(i){
  const a=locs[i]
- return '<strong>'+a[1]+'</strong><br>'+a[2]+'<br><a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination='+points[i].join(',')+'">'+t('route')+'</a>'
+ return '<strong>'+a[1]+'</strong><br>'+a[2]+'<br><a data-map-store="'+locs[i][0].toLowerCase()+'" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination='+points[i].join(',')+'">'+t('route')+'</a>'
 }
 function selectShop(i){
  selectedShop=i
@@ -148,4 +148,57 @@ let target=new URLSearchParams(location.search).get('lang')
 if(!target && current==='en')try{target=localStorage.getItem('newstarLanguage')}catch{}
 if(languages.includes(target)&&target!==current)goLanguage(target,true)
 render(current);setInterval(hours,30000)
-</script><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" onload="initMap()"></script></body></html>
+</script><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" onload="initMap()"></script><aside id="ns-consent" hidden aria-label="隐私与 Cookie"><div>是否允许使用 Google Analytics Cookie 统计访问量、门店电话和导航按钮的点击次数？ <button class="ns-manage" data-choice="show">隐私与 Cookie</button></div><div class="ns-options"><button data-choice="no">拒绝</button><button data-choice="yes">允许</button></div></aside>
+ <dialog id="ns-privacy" aria-labelledby="ns-title"><button data-choice="close" aria-label="关闭">×</button><h3 id="ns-title">隐私与 Cookie</h3><p>仅在你同意后，Hocquette Ltd 才会启用 Google Analytics 4。Google 会处理 Cookie 标识符、浏览器和设备信息、大致位置、访问来源、浏览的页面，以及电话和导航链接的点击记录。点击不代表实际通话或到店。我们使用这些统计来改进网站，不用于个性化广告。数据可能在新西兰境外处理。你的选择保存在本浏览器中，可随时在此修改。修改不会删除此前收集的数据。</p><p><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google 如何使用数据</a></p><p>如有隐私问题，或希望查阅、更正信息，请联系 <a href="mailto:admin@newstar.co.nz">admin@newstar.co.nz</a></p><div class="ns-options"><button data-choice="no">拒绝</button><button data-choice="yes">允许</button></div></dialog>
+ <script>(function measure(){
+ const id='G-373EPFYESV',key='newstar-ga-choice-v1',bar=document.getElementById('ns-consent'),policy=document.getElementById('ns-privacy')
+ let active=false,loaded=false
+ function read(){try{return localStorage.getItem(key)}catch{return null}}
+ function start(){
+  if(loaded||!/^www\.newstar\.co\.nz$/.test(location.hostname))return
+  loaded=active=true
+  window.dataLayer=window.dataLayer||[]
+  window.gtag=function(){window.dataLayer.push(arguments)}
+  gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})
+  gtag('js',new Date())
+  let origin=''
+  try{origin=new URL(document.referrer).origin}catch{}
+  gtag('config',id,{page_location:location.origin+location.pathname,page_referrer:origin,allow_google_signals:false,allow_ad_personalization_signals:false,language:document.documentElement.lang,cookie_domain:'newstar.co.nz'})
+  const tag=document.createElement('script')
+  tag.async=true;tag.src='https://www.googletagmanager.com/gtag/js?id='+id
+  document.head.append(tag)
+ }
+ function stop(){
+  active=false
+  window['ga-disable-'+id]=true
+  if(loaded)gtag('consent','update',{analytics_storage:'denied'})
+  for(const name of ['_ga','_ga_'+id.slice(2)])for(const suffix of ['',';domain=newstar.co.nz',';domain=www.newstar.co.nz'])document.cookie=name+'=; Max-Age=0; Path=/'+suffix
+ }
+ function apply(value){
+  bar.hidden=value==='yes'||value==='no'
+  if(value!=='yes')stop()
+  else if(!loaded){window['ga-disable-'+id]=false;start()}
+  else if(!active)location.reload()
+ }
+ document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-choice]')
+  if(b){
+   const choice=b.dataset.choice
+   if(choice==='show'){policy.showModal();return}
+   if(policy.open)policy.close()
+   if(choice==='close')return
+   try{localStorage.setItem(key,choice)}catch{}
+   apply(choice);return
+  }
+  if(!active||!e.isTrusted)return
+  const a=e.target.closest('a')
+  if(!a)return
+  const store=a.closest('article')?.id||a.dataset.mapStore
+  if(!['queenstown','frankton'].includes(store))return
+  const action=a.protocol==='tel:'?'phone':a.hostname==='www.google.com'&&a.pathname.startsWith('/maps/dir/')?'directions':null
+  if(action)gtag('event',store+'_'+action+'_click',{store_name:store,link_source:a.dataset.mapStore?'map':'store_card',site_language:document.documentElement.lang,send_to:id})
+ },true)
+ window.addEventListener('storage',e=>{if(!e.key||e.key===key)apply(read())})
+ window.addEventListener('pageshow',e=>{if(e.persisted)apply(read())})
+ if(!languages.includes(target)||current===target)apply(read())
+})()</script></body></html>
